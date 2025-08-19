@@ -1,0 +1,36 @@
+[
+    {
+        "id": "e91507cd",
+        "name": "birthday",
+        "date": "30/06/2005",
+        "participants": [
+            "akhi",
+            "dolly",
+            "subbulaksi.nana",
+            "amma.hassi"
+        ],
+        "type": "BirthdayParty"
+    },
+    {
+        "id": "4aafaa67",
+        "name": "birthday party",
+        "date": "28/08/2005",
+        "participants": [
+            "akhi",
+            "dolly.hanu"
+        ],
+        "type": "Event"
+    },
+    {
+        "id": "1ae3f5d7",
+        "name": "pillabachcha",
+        "date": "30/06/2005",
+        "participants": [
+            "Pillabachcha",
+            "Raaji",
+            "Ramanujan",
+            "dolly"
+        ],
+        "type": "BirthdayParty"
+    }
+]
